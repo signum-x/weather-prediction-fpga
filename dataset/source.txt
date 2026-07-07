@@ -1,0 +1,69 @@
+=========================================================
+DATASET SOURCE INFORMATION
+=========================================================
+
+Project:
+FPGA-Based Real-Time Weather Forecasting Using Machine Learning
+
+Dataset Name:
+Historical Weather Data of Goa, India
+
+Original Source:
+Kaggle
+
+Dataset Title:
+Historical Weather Data of Goa, India
+
+Dataset Author:
+nitinsss
+
+Dataset URL:
+https://www.kaggle.com/datasets/nitinsss/goa-india-weather-data
+
+Description:
+This dataset contains historical weather observations for Goa, India, including meteorological parameters such as temperature, relative humidity, atmospheric pressure, wind speed, wind direction, rainfall, and short-wave solar irradiation. The dataset was used as the primary source for training the Decision Tree machine learning model implemented in this project. :contentReference[oaicite:0]{index=0}
+
+Training Pipeline:
+Historical Weather Dataset
+        │
+        ▼
+Data Preprocessing (Python)
+        │
+        ▼
+Feature Selection
+        │
+        ▼
+Decision Tree Training
+        │
+        ▼
+Model Evaluation
+        │
+        ▼
+Verilog HDL Conversion
+        │
+        ▼
+FPGA Inference Engine
+
+Features Used for Model Training:
+- Temperature
+- Relative Humidity
+- Atmospheric Pressure
+- Wind Speed
+- Wind Direction
+- Rainfall
+- Short-wave Irradiation
+
+Deployment Inputs:
+During real-time operation, live environmental measurements are acquired from:
+- DHT22 Temperature & Humidity Sensor
+- Smartphone Barometer
+- Wind Anemometer
+
+The LDR (Light Sensor) is included in the hardware prototype for environmental monitoring but is not used as an input to the current decision-tree inference model.
+
+Repository Usage:
+The dataset is used only during the offline machine learning training phase.
+During deployment, the FPGA performs real-time inference using live sensor measurements instead of accessing the dataset directly.
+
+Acknowledgement:
+The author gratefully acknowledges the publicly available "Historical Weather Data of Goa, India" dataset published on Kaggle by nitinsss, which was used for training and evaluating the machine learning model employed in this project.
